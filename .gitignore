@@ -1,0 +1,49 @@
+# secrets
+backend/.env
+*.env
+!*.env.example
+TEST_LOGIN.txt
+
+# Recordings from real-phone tests: they hold personal and financial data
+# (names, phone numbers, UPI IDs, transactions), so they never leave the Mac.
+field-data/
+
+# The version log (an Excel sheet, one row per version) stays on the Mac.
+version-log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Flutter / Dart (mobile/ doesn't exist yet, kept ready for Milestone 2)
+mobile/.dart_tool/
+mobile/.flutter-plugin-dependencies
+mobile/build/
+mobile/android/.gradle/
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/Flutter.framework
+mobile/ios/Flutter/Flutter.podspec
+mobile/devtools_options.yaml
+**/ios/Runner.xcworkspace/xcuserdata/
+**/android/local.properties
+*.iml
+
+# macOS
+.DS_Store
+
+# Claude Code local session state
+.claude/
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# Docker
+backend/__pycache__/
+
+# Built apps to share with testers - never committed.
+dist/

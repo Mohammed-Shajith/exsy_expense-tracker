@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="payment_reader_label">exsy payment reader</string>
+    <string name="payment_reader_description">Records each payment you make in Google Pay, by reading its "Paid to" screen when the payment completes. exsy only receives Google Pay\'s screens, keeps nothing but payment-success screens, and stores them on this phone.</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- exsy 3.0's page colour: shown while the app starts. -->
+    <color name="exsy_page">#09150C</color>
+</resources>
